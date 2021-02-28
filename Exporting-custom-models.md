@@ -29,7 +29,12 @@ The role played by three of these textures is currently unknown. To ensure that 
   <b>Fig 1.</b> Image Texture Nodes can be added <i>via</i> these menus shown in the left image. On the right is a texture node named such that whichever texture it refers to will be entered into the "DiffuseTextureID" slot for this material in the exported model. Note that the shown texture node does not have a texture attached; you should ensure a texture is loaded by the node before exporting.
 </p>
 
-
 ## Exporting UV maps
+UV maps must also be assigned specific names. Each model can be assigned a maximum of three UV maps:
+* UVMap (UVs for the DiffuseTextureID)
+* UV2Map (UVs for the OverlayTextureID)
+* UV3Map (not known, presumably used for one of the unknown texture IDs)
+
+Ensure that the UV maps assigned to a mesh are assigned one of these three names in order for export to be successful.
 
 ## Changing the shader
