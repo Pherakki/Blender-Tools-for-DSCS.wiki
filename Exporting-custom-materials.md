@@ -1,4 +1,4 @@
-# Materials
+# Exporting Custom Materials
 ## Background
 The DSCS models handle materials and shaders thusly:
 * Each material refers to a shader file, given in the _shaders_ directory of an unpacked MVGL.
@@ -36,5 +36,12 @@ UV maps must also be assigned specific names. Each model can be assigned a maxim
 * UV3Map (not known, presumably used for one of the unknown texture IDs)
 
 Ensure that the UV maps assigned to a mesh are assigned one of these three names in order for export to be successful.
+
+<p align="center">
+  <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/uvmap.PNG?raw=true" alt="UV Map Naming"/>
+</p>
+<p align="center">
+  <b>Fig 2.</b> A single UV map on a mesh, assigned to the UVMap slot.
+</p>
 
 ## Changing the shader
