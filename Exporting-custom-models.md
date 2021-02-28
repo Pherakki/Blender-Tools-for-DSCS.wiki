@@ -19,16 +19,15 @@ Each material can refer to a maximum of eight different textures:
 * ToonTextureID (a texture used for toon-shading shadows)
 * UnknownTextureSlot3
 
-The role played by three of these textures is currently unknown. To ensure that the exported model will use a texture for one of these purposes, there must be an **Image Texture Node** in the node tree for the material.
+The role played by three of these textures is currently unknown. To ensure that the exported model will use a texture for one of these purposes, there must be an **Image Texture Node** in the node tree for the material. It doesn't matter what it is attached to, if anything; it just needs to exist with the **name of the relevant Texture Slot it should be placed in**.
 
 <p align="center">
   <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/add_tex_node.PNG?raw=true" alt="Add Image Texture Node"/>
+  <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/tex_node_naming.PNG?raw=true" alt="Add Image Texture Node"/>
 </p>
 <p align="center">
-  <b>Image Texture Nodes can be added <i>via</i> these menus.</b>
+  <b>Fig 1.</b> Image Texture Nodes can be added <i>via</i> these menus shown in the left image. On the right is a texture node named such that whichever texture it refers to will be entered into the "DiffuseTextureID" slot for this material in the exported model. Note that the shown texture node does not have a texture attached; you should ensure a texture is loaded by the node before exporting.
 </p>
-
-It doesn't matter what it is attached to, if anything; it just needs to exist with the **name of the relevant Texture Slot it should be placed in**.
 
 
 ## Exporting UV maps
