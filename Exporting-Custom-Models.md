@@ -26,7 +26,7 @@ If you're parenting a mesh under a new armature, remember to tell the mesh to de
 </p>
 If you're transferring the mesh from a different armature, remember to remove the armature modifier from the old armature in the Modifiers tab for each mesh you've moved in this way. Alternatively, ignore the previous step and just re-assign the armature used by the armature modifier.
 <p align="center">
-  <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/armature_modifier.PNG?raw=true" alt="Armature Modifiers" width=400/>
+  <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/armature_modifiers.PNG?raw=true" alt="Armature Modifiers" width=400/>
 </p>
 
 With the above information, you should be able to structure your model into the format described at the start of the page and shown below, at which point it is ready for export.
