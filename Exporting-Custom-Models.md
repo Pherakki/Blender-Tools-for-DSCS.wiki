@@ -24,7 +24,7 @@ If you're parenting a mesh under a new armature, remember to tell the mesh to de
 <p align="center">
   <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/armature_deform.PNG?raw=true" alt="Deform Mesh" width=400/>
 </p>
-If you're transferring the mesh from a different armature, remember to remove the armature modifier from the old armature in the Modifiers tab for each mesh you've moved in this way. Alternatively, ignore the previous step and just re-assign the armature used by the armature modifier.
+If you're transferring the mesh from a different armature, remember to remove the armature modifier from the old armature in the Modifiers tab on each mesh you've moved in this way. Alternatively, ignore the previous step and just re-assign the armature used by the armature modifier.
 <p align="center">
   <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/armature_modifiers.PNG?raw=true" alt="Armature Modifiers" width=400/>
 </p>
