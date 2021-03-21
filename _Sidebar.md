@@ -1,4 +1,4 @@
-[[Home]]
+* [[Home]]
 * Export
   * [[Exporting Custom Models]]
   * [[Exporting Custom Materials]]
