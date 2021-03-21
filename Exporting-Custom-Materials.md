@@ -29,6 +29,8 @@ The role played by three of these textures is currently unknown. To ensure that 
   <b>Fig 1.</b> Image Texture Nodes can be added <i>via</i> these menus shown in the left image. On the right is a texture node named such that whichever texture it refers to will be entered into the "DiffuseTextureID" slot for this material in the exported model. Note that the shown texture node does not have a texture attached; you should ensure a texture is loaded by the node before exporting.
 </p>
 
+In order for any new textures to be used in-game, they must be present in an "images" folder that gets installed along with your .name, .skel, and .geom files that are produced by the export function. 
+
 ## Exporting UV maps
 UV maps must also be assigned specific names. Each model can be assigned a maximum of three UV maps:
 * UVMap (UVs for the DiffuseTextureID)
@@ -45,3 +47,56 @@ Ensure that the UV maps assigned to a mesh are assigned one of these three names
 </p>
 
 ## Changing the shader
+If you're feeling dangerous, you can change the shader used by the material by adding a "Custom Property" to the material. This property must be called "shader_hex", and hold the name of a shader file found in the `shaders` folder of an unpacked MVGL.
+You must also add an additional set of "Custom Properties" - the arguments to the shader. Each shader accepts a set of *uniform*-type variables in the shader function declarations. You can see which variables these are by opening up the fragment shader and vertex shader (given the suffixes _fp and _vp respectively in the filename) for the particular shader you selected, and seeing which variables in the header have the type "uniform". You will need to create custom properties for any of the following variables that appear in the header of either the fragment or vertex shader:
+
+* DiffuseColor
+* Bumpiness
+* SpecularStrength
+* SpecularPower
+* ReflectionStrength
+* FresnelExp
+* FresnelMin
+* FuzzySpecColor
+* SubColor
+* SurfaceColor
+* Rolloff
+* VelvetStrength
+* OverlayBumpiness
+* OverlayStrength
+* Curvature
+* GlassStrength
+* UpsideDown
+* ParallaxBiasX
+* ParallaxBiasY
+* Time
+* ScrollSpeedSet1
+* ScrollSpeedSet2
+* ScrollSpeedSet3
+* OffsetSet1
+* OffsetSet2
+* DistortionStrength
+* LightMapStrength
+* LightMapPower
+* OffsetSet3
+* Fat
+* RotationSet1
+* RotationSet2
+* ScaleSet1
+* ZBias
+
+These are all float-type vectors, with a size between 1 and 4 - the shader header will tell you how large the data type is (e.g. if the type is 'float3', you must create a Custom Property in Blender with the name of the relevant shader argument that holds three floating-point numbers).
+
+Some of these also require textures in order to function properly, and this is not fully mapped out. What is currently known is that the following shader arguments require the following textures slots to be filled:
+
+* ReflectionStrength: CubeMapTextureID
+* OverlayStrength: OverlayTextureID 
+
+Note that, in order for this material to be rendered in-game, the relevant shader *must* be installed along with your models in the modded DSDBP archive. You can do this by creating a folder called "shaders" that sits at the same level as the "images" folder and the .name, .skel, and .geom files for your model, and copying the fragment shader and vertex shader (given the suffixes _fp and _vp respectively in the filename) into this folder.
+
+<p align="center">
+  <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/specularexample.PNG?raw=true" alt="UV Map Naming"/>
+</p>
+<p align="center">
+  <b>Fig 3.</b> A material with the shader <b>088101c1_00880111_00000000_00050000</b> specified, which expects an input "SpecularStrength". Note that texture slot data here will be overwritten by the tools on export and can be ignored.
+</p>
