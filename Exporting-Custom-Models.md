@@ -15,6 +15,24 @@ The images below show how to add these objects **in case your model does not alr
 <p align="center">
   <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/add_mesh.PNG?raw=true" alt="Add Mesh" width=400/>
 </p>
+
+To parent objects, drag-and-drop one object over another in the Outliner, holding down shift as you release the mouse button.
+<p align="center">
+  <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/parenting_objects.PNG?raw=true" alt="Parent Objects" width=400/>
+</p>
+If you're parenting a mesh under a new armature, remember to tell the mesh to deform with the armature but selecting both the mesh and armature in the Outliner (`CRTL + Click`) and then pressing `CTRL + P` in the 3D Viewport, then selecting 'Armature Deform' from the drop-down.
+<p align="center">
+  <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/armature_deform.PNG?raw=true" alt="Deform Mesh" width=400/>
+</p>
+If you're transferring the mesh from a different armature, remember to remove the armature modifier from the old armature in the Modifiers tab for each mesh you've moved in this way. Alternatively, ignore the previous step and just re-assign the armature used by the armature modifier.
+<p align="center">
+  <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/armature_modifier.PNG?raw=true" alt="Armature Modifiers" width=400/>
+</p>
+
+With the above information, you should be able to structure your model into the format described at the start of the page and shown below, at which point it is ready for export.
+
 <p align="center">
   <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/parenting_hierarchy.PNG?raw=true" alt="Export Hierarchy" width=400/>
 </p>
+
+Remember to be in **Object Mode** before you attempt to Export.
