@@ -10,16 +10,18 @@ By default, the tools will assign the shader `088100c1_00880111_00000000_0005800
 
 ## Assigning textures
 Each material can refer to a maximum of eight different textures:
-* DiffuseTextureID (the "base" texture)
-* NormalMapTextureID (a normal map)
-* CubeMapTextureID (a cube map, used for reflections)
-* UnknownTextureSlot1
-* OverlayTextureID (a second "base" texture overlaid on the first "base" texture)
-* UnknownTextureSlot2
-* ToonTextureID (a texture used for toon-shading shadows)
-* UnknownTextureSlot3
 
-The role played by three of these textures is currently unknown. To ensure that the exported model will use a texture for one of these purposes, there must be an **Image Texture Node** in the node tree for the material. It doesn't matter what it is attached to, if anything; it just needs to exist with the **name of the relevant Texture Slot it should be placed in**.
+* ColorSampler (the "base" texture)
+* NormalSampler (a normal map)
+* EnvSampler (a cube map, used for reflections)
+* LightSampler
+* OverlayColorSampler (a second "base" texture overlaid on the first "base" texture)
+* UnknownTextureSlot2 (a normal map for the overlay texture)
+* CLUTSampler(a texture used for toon-shading shadows)
+* EnvsSampler
+
+To ensure that the exported model will use a texture for one of these purposes, there must be an **Image Texture Node** in the node tree for the material. It doesn't matter what it is attached to, if anything; it just needs to exist with the **name of the relevant Texture Slot it should be placed in**.
+**Note: The names of image nodes in this wiki are out-of-date. Refer to the eight options above to find valid names.**
 
 <p align="center">
   <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/add_tex_node.PNG?raw=true" alt="Add Image Texture Node" width=400/>
@@ -32,10 +34,10 @@ The role played by three of these textures is currently unknown. To ensure that 
 In order for any new textures to be used in-game, they must be present in an "images" folder that gets installed along with your .name, .skel, and .geom files that are produced by the export function. 
 
 ## Exporting UV maps
-UV maps must also be assigned specific names. Each model can be assigned a maximum of three UV maps:
+Each model can be assigned a maximum of three UV maps. These are assigned to the three slots in the order they appear in Blender properties panel for that mesh. The roles played by the three slots are:
 * UVMap (UVs for the DiffuseTextureID)
 * UV2Map (UVs for the OverlayTextureID)
-* UV3Map (not known, presumably used for one of the unknown texture IDs)
+* UV3Map (not known)
 
 Ensure that the UV maps assigned to a mesh are assigned one of these three names in order for export to be successful.
 
