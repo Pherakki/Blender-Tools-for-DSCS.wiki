@@ -4,7 +4,7 @@ The DSCS models handle materials and shaders thusly:
 * Each material refers to a shader file, given in the _shaders_ directory of an unpacked MVGL.
 * Each material contains a list of arguments that must be passed to that shader file in order for it to work properly.
 
-The shaders are written in the Cg language and thus not able to be directly previewed in Blender. The ability to interact with these shaders from Blender is therefore highly limited. There are plans to write an [external tool](https://github.com/Pherakki/DSCSModelDataEditor) to allow these shaders to be assigned in a more visual manner, but such a tool has not yet left the planning stage.
+The shaders are written in the Cg language and thus not able to be directly previewed in Blender. The ability to interact with these shaders from Blender is therefore highly limited. There are plans to write an [external tool](https://github.com/Pherakki/DSCSModelDataEditor) to allow these shaders to be assigned in a more visual manner, but this tool is still under development.
 
 By default, the tools will assign the shader `088100c1_00880111_00000000_00058000` to any material with a diffuse texture (more on that in the next section), plus the toon texture `pc001ah01s.img`. This is enough to get the model to display, but does not provide any of the advanced features that can be accessed _via_ the shader files.
 
