@@ -73,3 +73,26 @@ The animation will play in-game at `24 * (scale factor of the NLA strip)` frames
 <p align="center">
   <b>Fig 8.</b> Scaling an NLA strip.
 </p>
+<p align="center">
+  <img src="https://github.com/Pherakki/Blender-Tools-for-DSCS/wiki/images/NLA_scale.PNG?raw=true" alt="Scale NLA Strip"/>
+</p>
+<p align="center">
+  <b>Fig 9.</b> Scaling an NLA strip precisely.
+</p>
+
+Every models requires an animation called `base`. This is the Base Animation for that model. This animation will play at all times, and other animations will be layered on top. This can consist of a single frame if you do not want such an animation.
+Every animation other than the Base is an "Overlay" animation, and they stack on top of the base. Most models have a blank Base animation so only an Overlay animation appears to play.
+
+The list of required animations for a particular model will depend on the purpose of the model. Check a similar model to the one you are trying to export to see what animations it will need. For example, a digimon will require the following at a minimum:
+* `base`: The Base Animation for the model.
+* `ba01`: The Attack animation for physical attacks.
+* `ba02`: The Attack animation for regular Skills.
+* `bs01`: The Attack animation for Special Skill 1.
+* `bs02`: The Attack animation for Special Skill 2.
+* `bd01`: The damage-taken animation.
+* `bd02`: The animation played when the digimon hits 0 HP, or when receiving a critical hit.
+* `bd03`: The animation played when a digimon gets up from being revived, or after receiving a critical hit.
+* `bg01`: The animation played when Guarding against an attack.
+* `bn01`: The rest animation.
+* `br01`: The run/movement animation.
+* `bv01`: The animation played after winning a battle.
