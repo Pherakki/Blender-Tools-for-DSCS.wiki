@@ -36,3 +36,7 @@ With the above information, you should be able to structure your model into the 
 </p>
 
 Remember to be in **Object Mode** before you attempt to Export.
+
+There are two restrictions on Meshes to bear in mind before exporting:
+* Each mesh must have **less that 56 non-empty vertex groups**. The tools will help you by automatically ignoring any empty vertex groups.
+* Each vertex must be weighted to **4 or less vertex groups**. The tools will help you by automatically ignoring any vertex groups with 0 weight. Additionally, an export option is provided to cut off vertex groups with an influence below a certain threshold, and the remaining weights will be automatically renormalised.
