@@ -63,7 +63,11 @@ To change the name of the exported file, rename the NLATrack by double-clicking 
   <b>Fig 7.</b> Renaming an NLA track.
 </p>
 
-Finally, you can adjust how quickly the animation is played by scaling the action. To do so, press 'S' whilst the mouse cursor is within the NLA Widget, and scale the track by dragging the mouse. You can re-align the start of the strip with frame 1 by pressing 'G' and dragging the mouse.
+Finally, you can adjust how quickly the animation is played by scaling the action. To do so:
+1) Drag the timeline cursor to frame 1
+2) Press 'S' whilst the mouse cursor is within the NLA Widget to activate scaling mode
+3) Scale the track by entering a number on the keyboard then pressing enter, or by dragging the mouse
+4) If you didn't pay attention to step 1, you can re-align the start of the strip with frame 1 by pressing 'G' and dragging the mouse. Remember to do step 1 next time.
 
 The animation will play in-game at `24 * (scale factor of the NLA strip)` frames per second, which should be the same speed Blender will run the animation with default settings and no bottleneck in the render speed.
 
